@@ -13,8 +13,8 @@
 class Raven < Formula
   desc "Static analyzer for the R language (LSP server + CLI)"
   homepage "https://github.com/jbearak/raven"
-  url "https://github.com/jbearak/raven/releases/download/v0.28.2/raven-macos-arm64.zip"
-  sha256 "69a9eefbfecc64956478875fc132b1a6320f8eb21959b8c0c31cdc2eec48faa1"
+  url "https://github.com/jbearak/raven/releases/download/v0.30.0/raven-macos-arm64.zip"
+  sha256 "d82a2217380fec8d1260f28a68a0c235b40df315d43ac640a4aa0e79936e97a2"
   license "GPL-3.0-or-later"
 
   # Drives `brew livecheck` / `brew bump` off the upstream GitHub releases.
